@@ -2,6 +2,7 @@ import { AppBar, Toolbar, Typography, Button, TextField, Box, InputAdornment, us
 import { Link } from "react-router-dom";
 import SearchIcon from "@mui/icons-material/Search";
 import "./NavbarCss.css"
+import logoImg from '../assets/LOGO.png';
 
 const Navbar = () => {
   const theme = useTheme();
@@ -9,9 +10,14 @@ const Navbar = () => {
     <AppBar position="static" sx={{ backgroundColor: theme.palette.primary.main }}>
       <Toolbar>
         {/* Logo / Title */}
-        <Typography variant="h6" sx={{ flexGrow: 1, color: '#fff' }}>
-          My Pet Shop
-        </Typography>
+        <Box
+          component={Link}
+          to="/"
+          sx={{ display: 'flex', alignItems: 'center', flexGrow: 1, textDecoration: 'none', color: 'inherit' }}
+        >
+          <Box component="img" src={logoImg} alt="logo" sx={{ height: 40, mr: 1 }} />
+          <Typography variant="h6" sx={{ color: '#fff' }}>PRANI VERSE</Typography>
+        </Box>
 
         {/* Search Box */}
         <Box sx={{ flexGrow: 2, display: "flex", justifyContent: "center" }}>
