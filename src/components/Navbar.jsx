@@ -1,14 +1,15 @@
-import { AppBar, Toolbar, Typography, Button, TextField, Box, InputAdornment } from "@mui/material";
+import { AppBar, Toolbar, Typography, Button, TextField, Box, InputAdornment, useTheme } from "@mui/material";
 import { Link } from "react-router-dom";
 import SearchIcon from "@mui/icons-material/Search";
 import "./NavbarCss.css"
 
 const Navbar = () => {
+  const theme = useTheme();
   return (
-    <AppBar position="static" sx={{backgroundColor:"#D4AF37"}}>
+    <AppBar position="static" sx={{ backgroundColor: theme.palette.primary.main }}>
       <Toolbar>
         {/* Logo / Title */}
-        <Typography variant="h6" sx={{ flexGrow: 1 }}>
+        <Typography variant="h6" sx={{ flexGrow: 1, color: '#fff' }}>
           My Pet Shop
         </Typography>
 
@@ -18,7 +19,7 @@ const Navbar = () => {
             variant="outlined"
             size="small"
             placeholder="Search..."
-            sx={{ width: "100%", maxWidth: 400, bgcolor: "white", borderRadius: 1 }}
+            sx={{ width: "100%", maxWidth: 400, bgcolor: theme.palette.background.paper, borderRadius: 1 }}
             InputProps={{
               startAdornment: (
                 <InputAdornment position="start">
@@ -31,15 +32,11 @@ const Navbar = () => {
 
         {/* Navigation Buttons */}
         <Box className="nav-btn">
-        <Button color="inherit" component={Link} to="/" >
-          Home
-        </Button>
-        <Button color="inherit" component={Link} to="/products">
-          Products
-        </Button>
-        <Button color="inherit" component={Link} to="/cart">
-          Cart
-        </Button>
+          <Button sx={{ color: '#fff' }} component={Link} to="/">Home</Button>
+          <Button sx={{ color: '#fff' }} component={Link} to="/products">Products</Button>
+          <Button sx={{ color: '#fff' }} component={Link} to="/cart">Cart</Button>
+          <Button sx={{ color: '#fff' }} component={Link} to="/login">Login</Button>
+          <Button sx={{ color: '#fff' }} component={Link} to="/register">Register</Button>
         </Box>
       </Toolbar>
     </AppBar>

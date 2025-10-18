@@ -2,7 +2,7 @@ import { Box, Grid, Card, CardMedia, CardContent, Typography, Button } from "@mu
 import React from "react";
 import { Link } from "react-router-dom";
 
-const imageUrl = "https://images.pexels.com/photos/14998027/pexels-photo-14998027/free-photo-of-photo-of-a-digital-camera-and-a-small-black-camcorder.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=1"
+const imageUrl = "https://mockuptree.com/wp-content/uploads/edd/2024/08/pet_food_bags_mockup.jpg"
 const products = [
   { id: 1, name: "Product", image: imageUrl, price: "$20" },
   { id: 2, name: "Product", image: imageUrl, price: "$25" },
